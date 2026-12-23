@@ -1,4 +1,4 @@
-# CampusMate — Android App with Common Screens
+# Android App with Screens
 
 Assignment 2, 3 and 4 · Android Application Development (Java + XML)
 
