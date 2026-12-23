@@ -1,6 +1,6 @@
 # Android App with Screens
 
-Assignment 2, 3 and 4 · Android Application Development (Java + XML)
+Android Application Development (Java + XML)
 
 CampusMate is a small student-portal app that implements the common screens found in most Android apps: splash, login, registration, password recovery, a dashboard of modules and a profile page. Authentication is simulated locally (no backend).
 
