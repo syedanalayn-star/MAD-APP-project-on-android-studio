@@ -2,19 +2,7 @@
 
 Android Application Development (Java + XML)
 
-CampusMate is a small student-portal app that implements the common screens found in most Android apps: splash, login, registration, password recovery, a dashboard of modules and a profile page. Authentication is simulated locally (no backend).
-
 **Assignment 4** adds six new feature modules on top of the dashboard: offline storage (SharedPreferences + SQLite behind a ContentProvider) with cloud sync, a Retrofit web-service client tested in Postman, a WebView mini-browser with an embedded website, Google Maps, instant notifications with broadcasting, and Google ML Kit OCR (image-to-text). See the **Assignment 4 features** section below.
-
-## Demo login
-
-| Field | Value |
-|---|---|
-| Email | `student@campusmate.edu` |
-| Username | `student` |
-| Password | `Student@123` |
-
-You can also register a new account and log in with it. Accounts are stored on the device with `SharedPreferences`.
 
 ## Screens and features
 
